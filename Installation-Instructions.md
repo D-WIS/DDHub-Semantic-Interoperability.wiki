@@ -40,7 +40,6 @@ First you need to clone the [DDHub-DSID-WP2-Common](https://github.com/D-WIS/DDH
 If you will test on a machine that has internet access, you can simply navigate to the folder DWIS.Blackboard.Client.Test and run the following command:
 ```
 cd .\DDHub-DSID-WP2-Common\src\DWIS.Vocabulary.OPCUA\DWIS.Blackboard.Client.Test
-```
 dotnet run
 ```
 If everything is alright you shall see
