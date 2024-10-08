@@ -1,1 +1,1 @@
-DWIS Installation Instructions
+DWIS Drilling and Wells Interoperability Standards
