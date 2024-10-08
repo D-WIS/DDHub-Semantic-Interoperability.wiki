@@ -48,7 +48,7 @@ The actions also generate a new version of the following nugets:
 * [DWIS.Vocabulary.Schemas](https://www.nuget.org/packages/DWIS.Vocabulary.Schemas)
 * [DWIS.Vocabulary.Standard](https://www.nuget.org/packages/DWIS.Vocabulary.Standard)
 
-If the vocabulary modifications are to be used in semantic definitions written as attributes in .Net code, one shall also update the nuget versions of `DWIS.Vocabulary.Schemas` in [`https://github.com/Open-Source-Drilling-Community/DotNetLibraries/tree/main/OSDC.DotnetLibraries.General/OSDC.DotnetLibraries.Drilling.DrillingProperties`](https://github.com/Open-Source-Drilling-Community/DotNetLibraries/tree/main/OSDC.DotnetLibraries.General/OSDC.DotnetLibraries.Drilling.DrillingProperties).
+If the vocabulary modifications are to be used in semantic definitions written as attributes in .Net code, one shall also update the nuget versions of `DWIS.Vocabulary.Schemas` in [`https://github.com/D-WIS/DDHub-DSID-WP2-Common/tree/main/src/DWIS.Vocabulary.OPCUA/DWIS.Client.ReferenceImplementation`](https://github.com/D-WIS/DDHub-DSID-WP2-Common/tree/main/src/DWIS.Vocabulary.OPCUA/DWIS.Client.ReferenceImplementation) and then update the nuget version of `DWIS.Client.ReferenceImplementation` in [`https://github.com/Open-Source-Drilling-Community/DotNetLibraries/tree/main/OSDC.DotnetLibraries.General/OSDC.DotnetLibraries.Drilling.DrillingProperties`](https://github.com/Open-Source-Drilling-Community/DotNetLibraries/tree/main/OSDC.DotnetLibraries.General/OSDC.DotnetLibraries.Drilling.DrillingProperties).
 
 
 
