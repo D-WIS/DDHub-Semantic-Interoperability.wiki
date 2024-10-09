@@ -7,4 +7,14 @@ To generate a new Blackboard docker image that is available on dockerhub, naviga
 To generate new nugets after upgrading the vocabulary, you need to edit the following scripts: [`pack-reference-implementation.bat`](https://github.com/D-WIS/DDHub-DSID-WP2-Common/blob/main/src/DWIS.Vocabulary.OPCUA/pack-reference-implementation.bat) and [`push-packages.bat`](https://github.com/D-WIS/DDHub-DSID-WP2-Common/blob/main/src/DWIS.Vocabulary.OPCUA/push-packages.bat) by changing the nuget version number. Then you need to run those two scripts.
 
 # Microstate Interpretation Engine
-## Generate the 
+## Generate the nugets for Model and ModelShared of Microstate Interpretation Engine
+There is a github action ([generate-pack-push-model.yml](https://github.com/D-WIS/MicroStateEngine/blob/main/.github/workflows/generate-pack-push-model.yml)) that is run each time code is changed in the solution. This github action does the following:
+* run the program JSonSD that generates the JSon schema from the classes defined in Model
+* run the program JSonCS that generates plain c# classes from the generated JSon schema. The plain classes are stored in ModelShared.
+* create a version number based on the current git version and iteration (adding an "alpha" to indicate that this is work in progress).
+* modify accordingly the version in the project files Model and ModelShared
+* generate new nuget packages
+* push the generated packages on github.org
+
+
+
